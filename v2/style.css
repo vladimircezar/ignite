@@ -144,7 +144,7 @@ nav a[aria-current]:after {
   background:
     linear-gradient(90deg, #060910de, transparent 78%),
     linear-gradient(0deg, var(--ink), transparent 22%),
-    url(fire.webp) center 63% / cover;
+    url(living-room.webp) center 39% / cover;
   display: grid;
   min-height: clamp(570px, 73vh, 820px);
   padding: 82px 0 96px;
@@ -181,7 +181,7 @@ h3 {
   text-wrap: balance;
 }
 h1 {
-  font-size: clamp(46px, 6.35vw, 101px);
+  font-size: clamp(46px, 5.85vw, 101px);
 }
 h2 {
   font-size: clamp(35px, 4vw, 65px);
@@ -450,9 +450,9 @@ output {
     min-height: 0;
     background:
       linear-gradient(0deg, var(--ink) 0%, transparent 12%),
-      linear-gradient(180deg, var(--ink) 39%, transparent 73%),
-      url(fire.webp) 78% bottom/auto 62% no-repeat;
-    padding: 54px 0 244px;
+      linear-gradient(180deg, var(--ink) 48%, transparent 65%),
+      url(living-room.webp) 98% bottom/auto 52% no-repeat;
+    padding: 54px 0 clamp(294px, 78vw, 460px);
   }
   .hero h1 {
     font-size: 11.45vw;
@@ -527,7 +527,7 @@ output {
     padding: 76px 0 90px;
     background-image:
       linear-gradient(90deg, #060910f5, #060910aa 44%, transparent 79%),
-      linear-gradient(0deg, var(--ink), transparent 22%), url(fire.webp);
+      linear-gradient(0deg, var(--ink), transparent 22%), url(living-room.webp);
   }
   .hero .lead {
     max-width: 44vw;
@@ -535,4 +535,10 @@ output {
 }
 .hero .lead {
   text-wrap: pretty;
+}
+@media (min-width: 681px) {
+  .hero {
+    background-position: center, center, left 5vw top 39%;
+    background-repeat: no-repeat;
+  }
 }
