@@ -140,11 +140,17 @@ nav a[aria-current]:after {
   padding: 11px 21px;
   font-size: 14px;
 }
+:root {
+  --hero-photo: url(living-room.webp);
+}
+:root.quiet-room {
+  --hero-photo: url(open-bible.webp);
+}
 .hero {
   background:
     linear-gradient(90deg, #060910de, transparent 78%),
     linear-gradient(0deg, var(--ink), transparent 22%),
-    url(living-room.webp) center 39% / cover;
+    var(--hero-photo) center 39% / cover;
   display: grid;
   min-height: clamp(570px, 73vh, 820px);
   padding: 82px 0 96px;
@@ -451,7 +457,7 @@ output {
     background:
       linear-gradient(0deg, var(--ink) 0%, transparent 12%),
       linear-gradient(180deg, var(--ink) 48%, transparent 65%),
-      url(living-room.webp) 98% bottom/auto 52% no-repeat;
+      var(--hero-photo) 98% bottom/auto 52% no-repeat;
     padding: 54px 0 clamp(294px, 78vw, 460px);
   }
   .hero h1 {
@@ -527,7 +533,7 @@ output {
     padding: 76px 0 90px;
     background-image:
       linear-gradient(90deg, #060910f5, #060910aa 44%, transparent 79%),
-      linear-gradient(0deg, var(--ink), transparent 22%), url(living-room.webp);
+      linear-gradient(0deg, var(--ink), transparent 22%), var(--hero-photo);
   }
   .hero .lead {
     max-width: 44vw;

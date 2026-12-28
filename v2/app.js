@@ -1,3 +1,6 @@
+// Choose once per page load, including when navigating back to Home.
+document.documentElement.classList.toggle("quiet-room", Math.random() < 0.5);
+
 const main = document.querySelector("main"),
   nav = document.querySelector("nav"),
   menu = document.querySelector("#menu");
